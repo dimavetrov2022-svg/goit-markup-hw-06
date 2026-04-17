@@ -338,8 +338,7 @@ img {
   justify-content: flex-start;
   flex-direction: column;
   gap: 40px;
-  padding-left: 16px;
-  margin-bottom: 168px;
+  margin-bottom: 0;
 }
 
 .nav-mobile-link {
@@ -372,7 +371,6 @@ img {
   flex-direction: column;
   gap: 24px;
   margin-bottom: 48px;
-  padding-left: 16px;
 }
 
 .contacts-mobile-link {
@@ -401,7 +399,6 @@ img {
   flex-direction: row;
   gap: 40px;
   padding-bottom: 40px;
-  padding-left: 16px;
   padding-right: 24px;
 }
 
